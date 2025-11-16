@@ -1,0 +1,16 @@
+{
+  "scriptId": "1OoT2NO_FS_re2d7cAithoVVHlem7mYVkBx6QMaXD22puQJQgbrMF5Z-Y",
+  "rootDir": "gas",
+  "scriptExtensions": [
+    ".js",
+    ".gs"
+  ],
+  "htmlExtensions": [
+    ".html"
+  ],
+  "jsonExtensions": [
+    ".json"
+  ],
+  "filePushOrder": [],
+  "skipSubdirectories": false
+}

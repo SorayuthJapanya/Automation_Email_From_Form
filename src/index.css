@@ -1,0 +1,16 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+@import "tailwindcss";
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+@theme {
+  --color-primary: #4ade80;
+  --color-primary-dark: #22c55e;
+  --color-dark: #1a1a1a;
+  --color-light: #f3f4f6;
+  --color-gray: #9ca3af;
+  --color-card: #252525;
+  --color-input: #333;
+}
